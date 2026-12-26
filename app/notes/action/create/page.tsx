@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import CreateNoteClient from "./CreateNoteClient";
+import NoteForm from "@/components/NoteForm/NoteForm";
 import css from "./CreateNote.module.css";
 
 export const metadata: Metadata = {
@@ -27,7 +27,7 @@ export default function CreateNotePage() {
     <main className={css.main}>
       <div className={css.container}>
         <h1 className={css.title}>Create note</h1>
-        <CreateNoteClient />
+        <NoteForm />
       </div>
     </main>
   );
